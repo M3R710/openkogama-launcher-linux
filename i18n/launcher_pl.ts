@@ -536,6 +536,10 @@
         <translation>można zmieniać rozmiar okna gry i je maksymalizować</translation>
     </message>
     <message>
+        <source>maximize stays windowed instead of switching to fullscreen</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <source>could not patch %1, the game keeps its own</source>
         <translation>nie udało się załatać %1, gra zostaje przy swoim pliku</translation>
     </message>
@@ -1869,6 +1873,62 @@ Pobrać też najbliższego klienta KoGaMy %3 (%4, %5)?</translation>
         <translation>Nie pytaj więcej przy dodawaniu map</translation>
     </message>
     <message>
+        <source>Recommended (Download)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Recommended</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Current</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Installed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Build</source>
+        <translation type="unfinished">Buduj</translation>
+    </message>
+    <message>
+        <source>Play</source>
+        <translation type="unfinished">Graj</translation>
+    </message>
+    <message>
+        <source>Download &amp; Build</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Download &amp; Play</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Choose version</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Recommended for &quot;%1&quot; (%2): KoGaMa %3</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Recommended for &quot;%1&quot;: KoGaMa %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Choose a KoGaMa version for &quot;%1&quot;:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Version</source>
+        <translation type="unfinished">Wersja</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation type="unfinished">Stan</translation>
+    </message>
+    <message>
         <source>Add this item to your inventory?</source>
         <translation>Dodać ten przedmiot do ekwipunku?</translation>
     </message>
@@ -2782,6 +2842,28 @@ Pobrać też najbliższego klienta KoGaMy %3 (%4, %5)?</translation>
 %2</source>
         <translation>Nie udało się zainstalować w %1
 %2</translation>
+    </message>
+    <message>
+        <source>Older Unity Web Player versions (such as 1.9.0.1) need TCP port 843 for their socket policy, otherwise the game shows &quot;Connection Lost&quot;.
+
+Linux restricts ports below 1024 by default. Enable port 843 now? (Standard system ports like 22, 80, and 443 stay protected.)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Enable port 843</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Launch anyway</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Could not enable port 843 automatically.
+
+You can enable it manually in a terminal:
+echo &apos;net.ipv4.ip_unprivileged_port_start=843&apos; | sudo tee /etc/sysctl.d/99-openkogama-webplayer.conf
+sudo sysctl --system</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <source>Files were removed after installing, check your antivirus.</source>
